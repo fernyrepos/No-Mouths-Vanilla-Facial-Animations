@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <ModMetaData>
-	<name>No Mouths - Vanilla Facial Animations</name>
+	<name>No Mouths - Facial Animations</name>
 	<author>ferny</author>
 	<packageId>ferny.nomouths</packageId>
 	<supportedVersions>
@@ -14,14 +14,10 @@
 			<packageId>nals.facialanimation</packageId>
 			<displayName>[NL] Facial Animation</displayName>
 			<steamWorkshopUrl>steam://url/CommunityFilePage/1635901197</steamWorkshopUrl>
-		</li>
-		<li>
-			<packageId>vanillaexpanded.vtexe.facialanims</packageId>
-			<displayName>Vanilla Textures Expanded - [NL] Facial Animation</displayName>
-			<steamWorkshopUrl>steam://url/CommunityFilePage/2816938779</steamWorkshopUrl>
+			<downloadUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=1635901197</downloadUrl>
 		</li>
 	</modDependencies>
-	<description>Removes the mouths from Vanilla Textures Expanded faces and Reel's Facial Animations faces.</description>
+	<description>Removes the mouths from Facial Animation faces.</description>
 	<loadAfter>
 		<li>Ludeon.Rimworld</li>
 		<li>Ludeon.Rimworld.Royalty</li>
@@ -31,5 +27,19 @@
 		<li>nals.facialanimation</li>
 		<li>vanillaexpanded.vtexe.facialanims</li>
 		<li>reel.facialanims</li>
+		<li>Hartarok.MassEffectXenotypes.FacialAnimation.Patches</li>
+		<li>lucius.anthrosonaefa</li>
+		<li>lucius.beliarfa</li>
+		<li>lucius.drellfa</li>
+		<li>lucius.faoftherim</li>
+		<li>lucius.goliannfa</li>
+		<li>lucius.koboldfa</li>
+		<li>lucius.korgfa</li>
+		<li>lucius.obsidiafa</li>
+		<li>lucius.rhyaethfa</li>
+		<li>lucius.varanfa</li>
+		<li>mammal.facialanimation</li>
+		<li>mythic.facialanimation</li>
+		<li>sd.fa.geneticheadsmods</li>
 	</loadAfter>
 </ModMetaData>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+	<Operation Class="PatchOperationReplace">
+		<xpath>/Defs/FacialAnimation.MouthTypeDef[not(defName="KeshigJaw" or starts-with(defName, "RD_Mouth"))]/texPath</xpath>
+		<value>
+			<texPath>NoMouths</texPath>
+		</value>
+	</Operation>
+</Patch>
